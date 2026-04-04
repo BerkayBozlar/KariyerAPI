@@ -24,7 +24,7 @@ namespace KariyerTakipAPI.Controllers
             return await _context.Applications.ToListAsync();
         }
 
-        // 2. YENİ EKLEME (POST) - Sisteme yeni bir başvuru kaydeder
+        // 2. Sisteme yeni bir başvuru kaydeder
         [HttpPost]
         public async Task<ActionResult<ApplicationRecord>> PostApplication(ApplicationRecord application)
         {
@@ -34,7 +34,7 @@ namespace KariyerTakipAPI.Controllers
             return CreatedAtAction(nameof(GetApplications), new { id = application.Id }, application);
         }
 
-        // 3. GÜNCELLEME (PUT) - Başvurunun durumunu değiştirir (Örn: Mülakat -> Kabul)
+        // 3. Başvurunun durumunu değiştirir
         [HttpPut("{id}")]
         public async Task<IActionResult> PutApplication(int id, ApplicationRecord application)
         {
