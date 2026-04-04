@@ -2,7 +2,7 @@
 
 **Kariyer Yolculuğum**, iş ve staj başvurularını karmaşık Excel tablolarından kurtarıp, modern web standartlarında, tek bir merkezden ve güvenli bir şekilde yönetmek amacıyla sıfırdan geliştirilmiş tam yığın (Full-Stack) bir web uygulamasıdır.
 
-🎥 **[Proje Tanıtım ve Mimari Anlatım Videosunu İzlemek İçin Tıklayın]([DRIVE_LINKI_BURAYA_GELECEK](https://drive.google.com/file/d/1wCR1WdalZt66BbP7WOiDHkmSoFojDp0c/view?usp=sharing))**
+🎥 **[Proje Tanıtım ve Mimari Anlatım Videosunu İzlemek İçin Tıklayın]([https://drive.google.com/file/d/1wCR1WdalZt66BbP7WOiDHkmSoFojDp0c/view])**
 
 ## Proje Amacı
 Bu proje, yazılım mühendisliği süreçlerinin uçtan uca (Frontend, Backend, Veritabanı ve Bulut Dağıtımı) nasıl entegre edilebileceğini kanıtlamak amacıyla geliştirilmiştir. Kullanıcılar, başvurdukları şirketleri, pozisyonları, son başvuru tarihlerini ve mülakat süreçlerini dinamik bir arayüz üzerinden anlık olarak takip edebilir ve güncelleyebilirler.
