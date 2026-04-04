@@ -27,7 +27,7 @@ Proje yerel ortamdan (localhost) çıkarılarak Amazon Web Services (AWS) üzeri
 * **AWS EC2 (Ubuntu):** Backend API'sinin ve SQLite veritabanının 7/24 barındırıldığı Linux sanal sunucusu. SSH üzerinden tünelleme yapılarak yönetilmektedir.
 * **AWS S3:** React ile derlenen (build) statik arayüz dosyalarının tüm dünyaya açık bir şekilde barındırıldığı (Static Website Hosting) obje depolama servisi.
 
-## 🌟 Temel Özellikler
+## Temel Özellikler
 * **Yeni Başvuru Ekleme:** Şirket adı, rol, platform ve son tarih bilgileriyle anında kayıt oluşturma.
 * **Durum Takibi:** Başvuruları "Test Aşamasında", "Mülakat Aşamasında", "Reddedildi" gibi farklı durum kodlarıyla ve renkleriyle sınıflandırma.
 * **Dinamik Geri Sayım:** Son başvuru tarihine (deadline) kalan gün sayısını otomatik hesaplama.
